@@ -1,0 +1,7 @@
+{
+  "name": "Lumière POS - Premium Restaurant Management",
+  "description": "A high-end, SaaS-inspired Restaurant POS system featuring visual table management, real-time analytics, inventory control, and a sleek tablet-responsive interface.",
+  "requestFramePermissions": [
+    "camera"
+  ]
+}
